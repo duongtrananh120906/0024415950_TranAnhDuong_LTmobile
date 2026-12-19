@@ -30,8 +30,8 @@ class MainHomePage extends StatefulWidget {
 
 class _MainHomePageState extends State<MainHomePage> {
   // Thông tin sinh viên
-  final String fullName = 'Nguyễn Lê Phúc Thịnh';
-  final String studentEmail = '0024416432@student.dthu.edu.vn';
+  final String fullName = 'Trần Ánh Dương';
+  final String studentEmail = '0024415950@student.dthu.edu.vn';
 
   // Trạng thái BottomNavigationBar
   int currentIndex = 0;
